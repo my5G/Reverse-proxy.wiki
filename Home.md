@@ -1,10 +1,11 @@
 Welcome to the my5G reverse proxy wiki!
 
-Installation:
+For installation, please check:
 * [from source]()
 * [from container]()
 
-[Configuration]()
+For configuration, check on:
+* [Configuration]()
 
 [Checking the basic installation]()
 
