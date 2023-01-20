@@ -33,7 +33,7 @@ $ go build app.go
 4- Edit [configuration](https://github.com/my5G/Reverse-proxy/blob/main/config/config.yaml) file and make the following procedures. For more details see the page [configuration]().
 
 
-<img width="20%" src="" alt="architecture"/>
+<img width="20%" src="https://github.com/my5G/Reverse-proxy/blob/main/docs/media/img/Architecture.png" alt="architecture"/>
 
 1. Configure **http** with the HTTP IP address and its port. You will need to use HTTP server and its API REST for configuration of AMFs. For example:
 ```yaml
