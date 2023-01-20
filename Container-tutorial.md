@@ -16,6 +16,9 @@ sctp:
   port: 9488
 ```
 
+<img width="80%" src="https://github.com/my5G/Reverse-proxy/blob/main/docs/media/img/Architecture.png" alt="architecture"/>
+
+
 - Build the images of my5G Reverse Proxy
 
 ```bash
