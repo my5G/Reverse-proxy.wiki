@@ -48,6 +48,7 @@ sctp:
 ```
 
 3. Use the API REST of Reverse proxy to setting the AMFs for load balacing of SCTP connections:
+ * For more information about [usage](https://github.com/my5G/Reverse-proxy/wiki/Usage).
 
 ```
 curl --location --request POST 'http://127.0.0.1:8080/api/v1/amf' --header 'Content-Type: application/json' --data-raw '{
