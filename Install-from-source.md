@@ -47,6 +47,6 @@ sctp:
   port: 9488
 ```
 
-<img width="60%" src="https://github.com/my5G/Reverse-proxy/blob/main/docs/media/img/Architecture.png" alt="architecture"/>
+<img width="80%" src="https://github.com/my5G/Reverse-proxy/blob/main/docs/media/img/Architecture.png" alt="architecture"/>
 
 Done! The software is successfully installed.
