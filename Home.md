@@ -7,8 +7,6 @@ For installation, please check:
 For configuration, check on:
 * [Configuration]()
 
-[Checking the basic installation]()
-
 [Usage]()
 
 [Troubleshooting]()
