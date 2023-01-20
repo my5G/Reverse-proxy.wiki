@@ -16,8 +16,28 @@ sctp:
   port: 9488
 ```
 
-<img width="80%" src="https://github.com/my5G/Reverse-proxy/blob/main/docs/media/img/Architecture.png" alt="architecture"/>
+3. Use the API REST of Reverse proxy to setting the AMFs for load balacing of SCTP connections:
+ * For more information about see the [usage page](https://github.com/my5G/Reverse-proxy/wiki/Usage).
 
+```
+curl --location --request POST 'http://127.0.0.1:8080/api/v1/amf' --header 'Content-Type: application/json' --data-raw '{
+    "name": "amf1",
+    "ip": "127.0.0.1",
+    "port": 38412,
+    "state": 1
+}'
+
+curl --location --request POST 'http://127.0.0.1:8080/api/v1/amf' --header 'Content-Type: application/json' --data-raw '{
+    "name": "amf2",
+    "ip": "127.0.0.1",
+    "port": 38413,
+    "state": 1
+}'
+```
+
+- Representing Topology:
+
+<img width="80%" src="https://github.com/my5G/Reverse-proxy/blob/main/docs/media/img/usecase.png" alt="architecture"/>
 
 - Build the images of my5G Reverse Proxy
 
