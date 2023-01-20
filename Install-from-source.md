@@ -65,7 +65,7 @@ curl --location --request POST 'http://127.0.0.1:8080/api/v1/amf' --header 'Cont
 }'
 ```
 
-4- Representing Topology:
+5- Representing Topology:
 
 <img width="80%" src="https://github.com/my5G/Reverse-proxy/blob/main/docs/media/img/usecase.png" alt="architecture"/>
 
