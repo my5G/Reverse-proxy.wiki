@@ -40,7 +40,7 @@ http:
   port: 8080
 ```
 
-2. Configure **sctp** with the Reverse Proxy IP address and its port. You will need to use Reverse proxy server to connect with your GNB/N3IWF. For example:
+2. Configure **sctp** with the Reverse Proxy IP address and its port. You will need to use these information to connect with your GNB/N3IWF. For example:
 ```yaml
 sctp:
   ip: "127.0.0.1"
