@@ -30,7 +30,7 @@ $ cd cmd
 $ go build app.go
 ```
 
-4- Edit [configuration](https://github.com/my5G/Reverse-proxy/blob/main/config/config.yaml) file and make the following procedures. For more details see the page [configuration]().
+4- Edit [configuration](https://github.com/my5G/Reverse-proxy/blob/main/config/config.yaml) file and make the following procedures.
 
 
 1. Configure **http** with the HTTP IP address and its port. You will need to use HTTP server and its API REST for configuration of AMFs. For example:
@@ -65,6 +65,7 @@ curl --location --request POST 'http://127.0.0.1:8080/api/v1/amf' --header 'Cont
 }'
 ```
 
+4- Representing Topology
 <img width="80%" src="https://github.com/my5G/Reverse-proxy/blob/main/docs/media/img/usecase.png" alt="architecture"/>
 
 Done! The software is successfully installed.
