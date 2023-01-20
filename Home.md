@@ -1,7 +1,7 @@
 Welcome to the my5G reverse proxy wiki!
 
 For installation, please check:
-* [from source]()
+* [from source](https://github.com/my5G/Reverse-proxy/wiki/Install-from-source)
 * [from container]()
 
 For configuration, check on:
