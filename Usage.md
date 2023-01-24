@@ -1,4 +1,4 @@
-- For added AMFs for load balacing in Reverse proxy you will need to fill the follow fields (name, ip, port, state (1-active to new SCTP connections, 0-inactive to new SCTP connections)):
+- To add AMFs for load balacing in Reverse proxy you will need to fill the follow fields (name, ip, port, state (1-active to new SCTP connections, 0-inactive to new SCTP connections)):
 
 ```
 curl --location --request POST 'http://127.0.0.1:8080/api/v1/amf' --header 'Content-Type: application/json' --data-raw '{
