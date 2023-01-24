@@ -47,7 +47,7 @@ sctp:
   port: 9488
 ```
 
-3. Use the API REST of Reverse proxy to setting the AMFs for load balacing of SCTP connections:
+3. Use the API REST of Reverse proxy to configure AMFs for load balacing of SCTP connections:
  * For more information see the [usage page](https://github.com/my5G/Reverse-proxy/wiki/Usage).
 
 ```
