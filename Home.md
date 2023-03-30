@@ -4,6 +4,6 @@ For installation, please check:
 * [from source](https://github.com/my5G/Reverse-proxy/wiki/Install-from-source)
 * [from container](https://github.com/my5G/Reverse-proxy/wiki/Container-tutorial)
 
-[Usage]()
+[Usage](https://github.com/my5G/Reverse-proxy/wiki/Usage)
 
 [Troubleshooting]()
